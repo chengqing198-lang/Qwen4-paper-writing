@@ -1,0 +1,17 @@
+engine,arm,display_name,f2d_holocadence_v30_doc_prob,f2d_holocadence_v30_flagged_sent_5pct,f2d_holocadence_v30_flagged_sent_1pct,f2d_holocadence_v30_human_doc_rate,quad_holocadence_v30_doc_prob,quad_holocadence_v30_flagged_sent_5pct,quad_holocadence_v30_human_doc_rate
+engine_a_qwen35_base,M0_Frozen_Baseline,M0 Frozen Baseline,0.4029,0.0701,0.0329,0.5,0.8044,0.8322,0.25
+engine_a_qwen35_base,M1_SynthSFT_Unconstrained,M1 Synth-SFT + Unconstr. Cap,0.9126,0.7342,0.5463,0.0,0.7612,0.5476,0.5
+engine_a_qwen35_base,M2_SynthSFT_NullSpace,M2 Synth-SFT + Null-Space Cap,0.8258,0.5406,0.3721,0.0,0.9095,0.7143,0.0
+engine_a_qwen35_base,M3_HumanSFT_Unconstrained,M3 Human-SFT + Unconstr. Cap,0.3395,0.0391,0.0331,0.75,0.8438,0.3066,0.0
+engine_a_qwen35_base,M4_HumanSFT_RandomNullSpace,M4 Human-SFT + Random-k Cap,0.0222,0.0407,0.0,1.0,0.5986,0.2622,0.25
+engine_a_qwen35_base,M5_NS_HSFT,M5 NS-HSFT (Stage I),0.1806,0.0313,0.0,1.0,0.5517,0.3337,0.5
+engine_a_qwen35_base,M6_NS_HSFT_CapOnly_GRPO,M6 NS-HSFT + CapOnly-GRPO,0.7549,0.1113,0.0856,0.0,0.4601,0.2287,0.5
+engine_a_qwen35_base,M7_NS_HSFT_MDV_GRPO,M7 NS-HSFT + MDV-GRPO (Ours),0.0147,0.0518,0.0,1.0,0.3888,0.1819,0.75
+engine_b_qwen4,M0_Frozen_Baseline,M0 Frozen Baseline,0.998,0.9788,0.9356,0.0,0.8206,0.6743,0.0
+engine_b_qwen4,M1_SynthSFT_Unconstrained,M1 Synth-SFT + Unconstr. Cap,0.632,0.4112,0.1771,0.25,0.6896,0.4292,0.25
+engine_b_qwen4,M2_SynthSFT_NullSpace,M2 Synth-SFT + Null-Space Cap,0.8232,0.465,0.3066,0.0,0.7598,0.6194,0.25
+engine_b_qwen4,M3_HumanSFT_Unconstrained,M3 Human-SFT + Unconstr. Cap,0.6271,0.0745,0.0129,0.25,0.4774,0.1961,0.5
+engine_b_qwen4,M4_HumanSFT_RandomNullSpace,M4 Human-SFT + Random-k Cap,0.4275,0.0576,0.0368,0.5,0.6496,0.3498,0.25
+engine_b_qwen4,M5_NS_HSFT,M5 NS-HSFT (Stage I),0.3466,0.0689,0.0208,0.75,0.4555,0.2092,0.5
+engine_b_qwen4,M6_NS_HSFT_CapOnly_GRPO,M6 NS-HSFT + CapOnly-GRPO,0.3983,0.0829,0.0373,0.75,0.4101,0.3517,0.5
+engine_b_qwen4,M7_NS_HSFT_MDV_GRPO,M7 NS-HSFT + MDV-GRPO (Ours),0.2437,0.0444,0.0,0.75,0.5619,0.2057,0.25

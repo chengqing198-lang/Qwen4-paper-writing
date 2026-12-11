@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use Qwen4-paper-writing or the NS-HSFT + MDV-GRPO framework, please cite it as below."
+title: "Qwen4-paper-writing: Period-Boundary Null-Space Human-Expository SFT and Multi-Domain Verifiable Discourse GRPO"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/Qwen4-paper-writing"
+url: "https://huggingface.co/chengqing198/Qwen4-paper-writing"
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: wangchengzhi22@mails.ucas.ac.cn

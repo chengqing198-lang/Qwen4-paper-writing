@@ -1,0 +1,5 @@
+model_tag,short_label,macro_7bench_pct,scientific_wmbe,quad_num_precision_pct,proseshield_unflagged_pct,holocadence_v30_doc_ai_prob,holocadence_human_struct_pct
+A0_Orig_Qwen35_Base,A0 Raw Base,76.19,0.7558,95.54,100.0,0.4029,92.99
+A7_FromBase_MDV_GRPO,A-M7 From-Base,77.01,0.7654,98.94,100.0,0.0147,94.82
+B0_Orig_Official_Qwen4,B0 Qwen4 Orig,84.57,0.6884,96.77,75.38,0.998,2.12
+B7_DeTaxed_Qwen4_MDV_GRPO,B-M7 De-Taxed,77.94,0.7849,99.61,100.0,0.2437,95.56
