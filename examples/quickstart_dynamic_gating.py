@@ -1,4 +1,4 @@
-"""Mode 3 (< 0.05 s Zero-Reload Dynamic Intent Gating) demo for chengqing198/Qwen4-paper-writing."""
+"""Mode 3 (< 0.05 s Zero-Reload Dynamic Intent Gating) demo for chengqing198/Qwen4-paper-writing v1.1.0."""
 from pathlib import Path
 import sys
 import torch
@@ -19,7 +19,7 @@ def main() -> None:
     attach_dual_slot_ns_lora(model, Path(local_dir) / "adapters" / "ns_lora_dual_slot", alpha_hum=1.0, alpha_cap=1.0)
 
     for alpha_hum, task_prompt in [
-        (1.0, "Draft a rigorous Results paragraph reporting a +93.44 percentage-point recovery in human sentence-cadence consistency."),
+        (1.0, "Draft a rigorous Results paragraph reporting how joint bilingual period-boundary null-space projection preserves both English and Mandarin human discourse cadence."),
         (0.0, "Write a Python function `longest_increasing_path(matrix)` using memoized DFS."),
     ]:
         set_hum_scale(model, alpha_hum=alpha_hum)

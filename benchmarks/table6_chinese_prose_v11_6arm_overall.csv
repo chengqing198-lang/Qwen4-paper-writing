@@ -1,0 +1,19 @@
+genre_scope,model_tag,display_name,n_essays,mean_cjk_chars,holocadence_doc_ai_prob,one_minus_ai_prob_pct,human_doc_verdict_pct,human_struct_sent_pct,flagged_sent_1pct_pct,pure_prose_no_md_pct,no_rep_loop_pct,clean_prose_no_artifact_pct,cliche_per_1k_cjk,sent_len_cv,sent_len_iqr_cjk,dag_grounding_pct,hollow_ending_pct,anchor_recall_pct,cross_seed_diversity_pct
+academic_prose,A0_Orig_Qwen35_Base,A0 Qwen3.5-Base (Orig),100,723.5,0.51,49.0,59.0,70.32,22.08,45.0,96.0,42.0,0.42,0.368,19.45,82.7,6.8,92.87,94.51
+academic_prose,A7_v10_Qwen35_paper_writing,A7 Qwen3.5-paper-writing (v1.0 EN),100,589.7,0.5246,47.54,64.0,73.71,19.68,86.0,83.0,71.0,0.71,0.32,16.74,87.18,3.31,83.84,92.01
+academic_prose,A7_v11_Qwen35_paper_writing,A7 Qwen3.5-paper-writing (v1.1 EN+ZH),100,468.2,0.48,52.0,66.0,78.08,13.7,100.0,86.0,86.0,0.43,0.306,17.23,91.51,1.92,98.42,88.59
+academic_prose,B0_Orig_Official_Qwen4,B0 Official Qwen4 (Orig),100,903.3,0.4576,54.24,67.0,72.69,18.41,64.0,100.0,64.0,0.34,0.412,27.72,74.61,5.18,81.84,93.93
+academic_prose,B7_v10_Qwen4_paper_writing,B7 Qwen4-paper-writing (v1.0 EN),100,690.9,0.5678,43.22,58.0,63.32,23.8,95.0,96.0,91.0,0.61,0.343,18.07,83.23,3.12,88.29,93.97
+academic_prose,B7_v11_Qwen4_paper_writing,B7 Qwen4-paper-writing (v1.1 EN+ZH),100,595.9,0.5135,48.65,63.0,74.0,12.42,100.0,93.0,93.0,0.33,0.313,16.67,85.64,3.4,99.13,91.5
+literary_prose,A0_Orig_Qwen35_Base,A0 Qwen3.5-Base (Orig),100,591.3,0.7358,26.42,40.0,48.81,32.01,68.0,94.0,62.0,0.04,0.446,15.87,25.59,53.89,78.2,98.7
+literary_prose,A7_v10_Qwen35_paper_writing,A7 Qwen3.5-paper-writing (v1.0 EN),100,513.6,0.6708,32.92,33.0,53.37,31.91,25.0,92.0,22.0,0.35,0.434,14.34,31.51,40.71,61.6,98.43
+literary_prose,A7_v11_Qwen35_paper_writing,A7 Qwen3.5-paper-writing (v1.1 EN+ZH),100,496.0,0.6888,31.12,44.0,53.3,28.98,100.0,88.0,88.0,0.53,0.391,11.87,41.52,44.68,97.4,95.88
+literary_prose,B0_Orig_Official_Qwen4,B0 Official Qwen4 (Orig),100,779.3,0.7095,29.05,43.0,51.99,28.25,100.0,100.0,100.0,0.04,0.559,23.43,24.78,53.81,91.4,98.09
+literary_prose,B7_v10_Qwen4_paper_writing,B7 Qwen4-paper-writing (v1.0 EN),100,657.2,0.5886,41.14,60.0,64.41,20.91,100.0,78.0,78.0,0.44,0.405,12.62,43.21,33.06,84.8,98.05
+literary_prose,B7_v11_Qwen4_paper_writing,B7 Qwen4-paper-writing (v1.1 EN+ZH),100,558.1,0.7133,28.67,42.0,52.73,30.94,100.0,78.0,78.0,0.16,0.371,11.93,43.15,38.8,97.2,96.18
+all_pooled,A0_Orig_Qwen35_Base,A0 Qwen3.5-Base (Orig),200,657.4,0.6229,37.71,49.5,59.56,27.05,56.5,95.0,52.0,0.23,0.407,17.66,54.15,30.35,85.53,96.61
+all_pooled,A7_v10_Qwen35_paper_writing,A7 Qwen3.5-paper-writing (v1.0 EN),200,551.6,0.5977,40.23,48.5,63.54,25.8,55.5,87.5,46.5,0.53,0.377,15.54,59.35,22.01,72.72,95.22
+all_pooled,A7_v11_Qwen35_paper_writing,A7 Qwen3.5-paper-writing (v1.1 EN+ZH),200,482.1,0.5844,41.56,55.0,65.69,21.34,100.0,87.0,87.0,0.48,0.348,14.55,66.51,23.3,97.91,92.23
+all_pooled,B0_Orig_Official_Qwen4,B0 Official Qwen4 (Orig),200,841.3,0.5835,41.65,55.0,62.34,23.33,82.0,100.0,82.0,0.19,0.486,25.58,49.7,29.49,86.62,96.01
+all_pooled,B7_v10_Qwen4_paper_writing,B7 Qwen4-paper-writing (v1.0 EN),200,674.1,0.5782,42.18,59.0,63.86,22.35,97.5,87.0,84.5,0.52,0.374,15.34,63.22,18.09,86.55,96.01
+all_pooled,B7_v11_Qwen4_paper_writing,B7 Qwen4-paper-writing (v1.1 EN+ZH),200,577.0,0.6134,38.66,52.5,63.37,21.68,100.0,85.5,85.5,0.24,0.342,14.3,64.39,21.1,98.17,93.84
